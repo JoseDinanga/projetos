@@ -36,6 +36,7 @@ a {
 
 a:hover {
     color: #44B5F8;
+    transition: 0.5s;
 }
 
 #inicio {
