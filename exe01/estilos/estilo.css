@@ -9,9 +9,31 @@ body {
 }
 
 header {
-    position: relative;
     background-color: #141F61;
     height: 50px;
+    width: 100%;
+}
+
+#form {
+    margin-bottom: 30px;
+}
+
+#priout {
+    margin-left: 426px; 
+    margin-right: 400px;
+}
+
+span {
+    margin-right: 400px;
+}
+
+#terout {
+    margin-left: 426px;
+}
+
+#range {
+    width: 510px; 
+    margin-left: 426px;
 }
 
 h2 {
@@ -61,7 +83,6 @@ p {
 
 #cards {
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-around;
 }
 
@@ -71,7 +92,6 @@ p {
     background-color: white;
     padding: 10px;
     border-radius: 10px;
-    margin-bottom: 10px;
 }
 
 #card2 {

@@ -1,0 +1,50 @@
+@media (min-width: 100px) and (max-width: 767px) {
+    ul {
+        display: flex;
+    }
+
+    li {
+        flex-direction: row;
+    }
+
+    #priout {
+        margin-left: 100px;
+    }
+
+    span {
+        margin-right: 0px;
+    }
+
+    #range {
+        width: 400px;
+        margin: auto;
+    }
+
+    #cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    #card1 {
+        width: 330px;
+        margin-left: 20px;
+        margin-top: 10px;
+    }
+
+    #card2 {
+        padding-bottom: 60px;
+    }
+
+    #card3 {
+        padding-bottom: 60px;
+    }
+
+    .sections {
+        margin-bottom: 40px;
+    }
+
+    #imgpri {
+        width: 330px;
+    }
+}

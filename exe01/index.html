@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=p, initial-scale=1.0">
     <link rel="shortcut icon" href="imagens/logo jd.png" type="image/x-icon">
     <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/telas.css">
     <title>CodeCrafters</title>
 </head>
 <body>
@@ -26,22 +27,21 @@
             <h1 id="tit1">Suba de Nível: Série de Desafios Intermediários de HTML & CSS</h1>
             <p id="par">Parabéns! Você concluiu todos os desafios deste módulo com sucesso.</p>
 
-            <output style="margin-left: 426px; margin-right: 400px;">Progresso</output>
-            <output>10/10</output> <br>
-
-            <input type="range" style="width: 510px; margin-left: 426px;" value="100">
-            <a href="" style="background-color: #2C7AFA; margin-left: 20px; padding: 7px; border-radius: 5px;">Ver certificado</a> <br>
-
-            <output style="margin-left: 426px;">100% Concluído</output>
+            <div id="form">
+                <output id="priout">Progresso <span></span> 10/10</output> <br>
+                <input type="range" value="100" id="range">
+                <a href="" style="background-color: #2C7AFA; margin-left: 20px; padding: 7px; border-radius: 5px;">Ver certificado</a> <br>
+                <output id="terout">100% Concluído</output>
+            </div>
         </section>
 
         <div id="cards">
-            <section id="card1">
+            <section id="card1" class="sections">
                 <h3 style="display: inline;">#01 - Cartão de Perfil</h3>
                 <p style="background-color: #D2F4DF; display: inline; padding: 2px; border-radius: 5px;">Concluído</p>
                 <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestiae nostrum quo similique odio magnam in</p>
 
-                <img src="imagens/circulo-azul-com-usuario-branco_78370-4707.jpg" alt="Imagem perfil"> <br>
+                <img id="imgpri" src="imagens/circulo-azul-com-usuario-branco_78370-4707.jpg" alt="Imagem perfil"> <br>
                 <img style="width: 80px; margin: -10px;" src="imagens/html.webp" alt="Imagem HTML">
                 <img style="width: 43px;" src="imagens/css.jpg" alt="Imagem CSS">
                 <img style="width: 42px;" src="imagens/www.png" alt="Imagem da www">
@@ -49,7 +49,7 @@
                 <a href="#top" style="background-color: #2C7AFA; padding: 5px; border-radius: 5px; position: absolute; bottom: 20px; right: 30px; display: inline-block;">View Solution</a>
             </section>
 
-            <section id="card2">
+            <section id="card2" class="sections">
                 <h3 style="display: inline;">#02 - Menu de Navegação</h3>
 
                 <p style="background-color: #D2F4DF; display: inline; padding: 2px; border-radius: 5px;">Concluído</p>
@@ -66,7 +66,7 @@
                 <a href="#top" style="background-color: #2C7AFA; padding: 5px; border-radius: 5px; position: absolute; bottom: 20px; right: 30px;">View Solution</a>
             </section>
             
-            <section id="card3">
+            <section id="card3" class="sections">
                 <h3 style="display: inline;">#03 - Formulário Dinâmico</h3>
 
                 <p style="background-color: #D2F4DF; display: inline; padding: 2px; border-radius: 5px;">Concluído</p>
