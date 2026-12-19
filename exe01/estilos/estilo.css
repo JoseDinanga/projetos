@@ -62,17 +62,16 @@ p {
 #cards {
     display: flex;
     flex-wrap: wrap;
-    margin: auto;
-    margin: 0px 120px;
+    justify-content: space-around;
 }
 
 #card1 {
     position: relative;
     width: 300px;
-    flex: auto;
     background-color: white;
     padding: 10px;
     border-radius: 10px;
+    margin-bottom: 10px;
 }
 
 #card2 {
@@ -82,7 +81,6 @@ p {
     margin-left: 30px;
     padding: 10px;
     border-radius: 10px;
-    flex: auto;
 }
 
 #card3 {
@@ -92,7 +90,6 @@ p {
     margin-left: 30px;
     padding: 10px;
     border-radius: 10px;
-    flex: auto;
 }
 
 .img {
