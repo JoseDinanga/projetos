@@ -1,4 +1,10 @@
 @media (min-width: 100px) and (max-width: 767px) {
+    nav {
+        position: absolute;
+        right: 50px;
+        font-size: 8px;
+    }
+
     ul {
         display: flex;
     }
@@ -8,11 +14,14 @@
     }
 
     #priout {
-        margin-left: 100px;
+        display: none;
     }
 
-    span {
-        margin-right: 0px;
+    #botao {
+        background-color: #2C7AFA; 
+        margin-left: 20px; 
+        padding: 7px; 
+        border-radius: 5px;
     }
 
     #range {
