@@ -19,6 +19,7 @@ header {
 header > h1 {
     color: white;
     margin-right: 40px;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.404);
 }
 
 ul {
