@@ -50,6 +50,11 @@ main {
     box-shadow: 2px 2px 3px black;
 }
 
+p {
+    text-align: justify;
+    text-indent: 30px;
+}
+
 @media screen and (min-width: 300px) and (max-width: 555px){
     header > h1 {
         width: 100%;
