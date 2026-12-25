@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+header {
+    padding: 20px 40px 20px 20px;
+}
+
+section {
+    background-color: rgba(211, 211, 211, 0.589);
+    padding: 20px 40px 20px 20px;
+}
+
+h2, h1 {
+    margin: 0px 0px 10px 0px;
+}
+
+#div1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+#div1 ~ h2 {
+    margin-top: 20px;
+}
+
+#div2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+p {
+    text-align: justify;
+}
+
+div > p {
+    flex-basis: 50%;
+    text-align: justify;
+}
+
+img, iframe {
+    width: 45%;
+    height: 35vh;
+}
+
+footer {
+    padding: 20px 40px 20px 20px;
+}
