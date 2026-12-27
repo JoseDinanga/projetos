@@ -54,6 +54,7 @@ section {
 img {
     display: block;
     margin: auto;
+    width: auto;
 }
 
 /* Artigo 2 */
