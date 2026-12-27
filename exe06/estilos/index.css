@@ -53,6 +53,7 @@ section {
 img {
     display: block;
     margin: auto;
+    wdith: 90%; 
 }
 
 /* Artigo 2 */
