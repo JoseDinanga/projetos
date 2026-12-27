@@ -1,54 +1,76 @@
+/* Geral */
+
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
-}
-
-header {
-    padding: 20px 40px 20px 20px;
-}
-
-section {
-    background-color: rgba(211, 211, 211, 0.589);
-    padding: 20px 40px 20px 20px;
-}
-
-h2, h1 {
-    margin: 0px 0px 10px 0px;
-}
-
-#div1 {
-    display: flex;
-    justify-content: space-between;
-}
-
-#div1 ~ h2 {
-    margin-top: 20px;
-}
-
-#div2 {
-    display: flex;
-    justify-content: space-between;
+    font-family: arial;
 }
 
 p {
     text-align: justify;
+    margin: 20px 20px 20px 0px;
 }
 
-div > p {
-    flex-basis: 50%;
-    text-align: justify;
+h2 {
+    margin-top: 20px;
 }
 
-img, iframe {
-    width: 45%;
-    height: 35vh;
+/* Cabecalho */
+
+header {
+    margin: 20px;
 }
+
+/* Corpo */
+
+section {
+    background-color: rgba(211, 211, 211, 0.411);
+    padding: 20px 30px 20px 20px;
+    display: flex;
+    flex-flow: column nowrap;
+}
+
+.text {
+    flex: 1 1 500px;
+}
+
+.media {
+    flex: 1 0 400px;
+}
+
+/* Artigo 1 */ 
+
+#artigo1 {
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row wrap-reverse;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
+
+/* Artigo 2 */
+
+#artigo2 {
+    display: flex;
+    justify-content: space-between;
+    flex-flow: row wrap;
+}
+
+iframe {
+    display: block;
+    margin: auto;
+    width: 90%;
+}
+
+/* Rodapé */
 
 footer {
-    padding: 20px 40px 20px 20px;
+    margin: 20px ;
 }
