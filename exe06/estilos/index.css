@@ -51,10 +51,13 @@ section {
     flex-flow: row wrap-reverse;
 }
 
+#media1 {
+    display: flex;
+    justify-content: center;
+}
+
 img {
-    display: block;
-    margin: auto;
-    width: auto;
+    
 }
 
 /* Artigo 2 */
