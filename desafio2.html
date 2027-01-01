@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 03 - Mãos Solidárias</title>
+    <style>
+        /* Reset e Variáveis */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --bg-light: #f8fafc;
+            --bg-white: #ffffff;
+            --primary: #0f766e;
+            --primary-hover: #115e59;
+            --accent: #f59e0b;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: var(--bg-white);
+            padding: 1.2rem 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .btn-nav {
+            background-color: var(--primary);
+            color: #ffffff;
+            padding: 0.6rem 1.4rem;
+            border-radius: 6px;
+        }
+
+        .btn-nav:hover {
+            background-color: var(--primary-hover);
+            color: #ffffff;
+        }
+
+        /* Seção Hero */
+        .hero {
+            background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+            color: #ffffff;
+            padding: 5rem 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            max-width: 750px;
+            margin: 0 auto 1.2rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            color: #ccfbf1;
+        }
+
+        .btn-hero {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #1e293b;
+            padding: 0.9rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-hero:hover {
+            background-color: #d97706;
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        /* Barra de Progresso da Meta */
+        .meta-container {
+            max-width: 800px;
+            margin: -2.5rem auto 3rem;
+            background-color: var(--bg-white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            border: 1px solid var(--border);
+        }
+
+        .meta-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.8rem;
+            font-weight: 700;
+        }
+
+        .progress-bg {
+            width: 100%;
+            height: 16px;
+            background-color: #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            width: 68%;
+            height: 100%;
+            background-color: var(--primary);
+            border-radius: 10px;
+        }
+
+        .meta-footer {
+            margin-top: 0.8rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        /* Seção Como Ajudar */
+        .section {
+            padding: 3rem 8% 5rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 3rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: var(--bg-white);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--text-dark);
+            color: #cbd5e1;
+            text-align: center;
+            padding: 2.5rem 8%;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .meta-container {
+                margin: -1.5rem 5% 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Mãos Solidárias</a>
+        <nav>
+            <ul>
+                <li><a href="#como-ajudar">Como Ajudar</a></li>
+                <li><a href="#pontos">Pontos de Recolha</a></li>
+                <li><a href="#doar" class="btn-nav">Fazer Doação</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Juntos podemos levar alimento a quem mais precisa.</h1>
+        <p>Uma iniciativa comunitária para conectar voluntários, doadores e famílias em situação de vulnerabilidade.</p>
+        <a href="#como-ajudar" class="btn-hero">Quero Contribuir Agora</a>
+    </section>
+
+    <div class="meta-container" id="doar">
+        <div class="meta-header">
+            <span>Meta Mensal: 500 Cestas Básicas</span>
+            <span>68% Concluído</span>
+        </div>
+        <div class="progress-bg">
+            <div class="progress-fill"></div>
+        </div>
+        <p class="meta-footer">Já arrecadámos 340 cestas este mês. Faltam apenas 160 para atingirmos o objetivo!</p>
+    </div>
+
+    <section class="section" id="como-ajudar">
+        <h2 class="section-title">Como Podes Fazer a Diferença</h2>
+        <p class="section-subtitle">Existem várias formas simples de apoiar a nossa comunidade hoje mesmo.</p>
+
+        <div class="grid">
+            <article class="card">
+                <div class="icon">🥫</div>
+                <h3>Doar Alimentos</h3>
+                <p>Entrega alimentos não perecíveis como arroz, feijão, óleo e massa nos nossos pontos de recolha.</p>
+            </article>
+
+            <article class="card">
+                <div class="icon">🤝</div>
+                <h3>Ser Voluntário</h3>
+                <p>Ajuda-nos a organizar as cestas básicas e a fazer a entrega às famílias aos fins de semana.</p>
+            </article>
+
+            <article class="card" id="pontos">
+                <div class="icon">📢</div>
+                <h3>Partilhar a Causa</h3>
+                <p>Divulga esta página com os teus amigos e familiares para alcançarmos ainda mais apoio.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2027 Mãos Solidárias — Projeto comunitário feito apenas com HTML5 e CSS3.</p>
+    </footer>
+
+</body>
+</html>
